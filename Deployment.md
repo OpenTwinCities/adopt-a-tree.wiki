@@ -1,4 +1,4 @@
-Adopt-a-Tree runs on AWS.
+Adopt-a-Tree runs on AWS EC2 instances.
 
 Contact @wbushey (https://github.com/OpenTwinCities/adopt-a-tree/commits?author=wbushey) to do a deployment.
 
